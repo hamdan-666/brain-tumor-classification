@@ -1,0 +1,10 @@
+# Dataset (besar, jangan diunggah)
+data/
+
+# Model biner
+models/*.joblib
+
+# Lainnya
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

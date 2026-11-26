@@ -1,0 +1,12 @@
+{
+  "model": "SVM (RBF)",
+  "feature_set": "CSV + fitur citra",
+  "best_params": {"clf__C": 10, "clf__gamma": 0.01},
+  "cv_roc_auc": 0.9996,
+  "test_roc_auc": 0.9996,
+  "test_accuracy_thr0.5": 0.9905,
+  "test_recall_thr0.5": 0.982,
+  "threshold": 0.4164,
+  "test_recall_tuned": 0.982,
+  "test_f1_tuned": 0.9865
+}
